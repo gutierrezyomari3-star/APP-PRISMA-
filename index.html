@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prisma - Tienda de Ropa | Primavera 2025</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Prisma <i class="fas fa-gem"></i></h1> 
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#inicio">INICIO</a></li>
+                <li><a href="#categorias">NUEVA COLECCIÓN</a></li> 
+                <li><a href="#novedades">CATÁLOGO</a></li> 
+                <li><a href="#ofertas">OFERTAS</a></li> 
+                <li><a href="#blog">BLOG</a></li> <li><a href="#contacto">CONTACTO</a></li>
+                <li><a href="#login-modal" class="btn-login-nav">Iniciar Sesión</a></li> 
+            </ul>
+        </nav>
+        <div class="user-icons">
+            <a href="#"><i class="fas fa-shopping-bag"></i></a>     <a href="#"><i class="fas fa-search"></i></a>          <a href="#"><i class="far fa-heart"></i></a>           </div>
+    </header>
+
+<section id="inicio" class="hero">
+    
+    <div class="hero-content hero-overlay-content">
+        <h1>Primavera 2025: Descubre la Nueva Temporada</h1>
+        <a href="#categorias" class="btn btn-primary">Nueva Colección</a>
+    </div>
+
+    <div class="hero-carousel"> 
+        <div class="carousel-track">
+            
+            <div class="carousel-item">
+                <img src="imagen/banner-carrusel.png" alt="Mi Nueva Coleccion">
+            </div>
+            
+            <div class="carousel-item">
+                <img src="imagen/tendencias de verano.png" alt="Tendencias de Verano">
+            </div>
+            
+            <div class="carousel-item">
+                <img src="imagen/accesorios-para-todos.png" alt="Accesorios para Todos">
+            </div>
+            
+        </div>
+    </div>
+    <button class="carousel-btn prev" id="prev-btn" aria-label="Anterior">‹</button>
+    <button class="carousel-btn next" id="next-btn" aria-label="Siguiente">›</button>
+</section> </div>
+
+<div class="checkout-form-column">
+            
+            <h3>1. Pago con Tarjeta (Crédito/Débito)</h3>
+            
+            <form id="payment-form" class="checkout-form payment-form">
+                
+                <label for="card-name">Nombre en la Tarjeta</label>
+                <input type="text" id="card-name" name="card-name" required placeholder="Ej: JUAN PEREZ">
+                
+                <label for="card-number">Número de Tarjeta</label>
+                <input type="text" id="card-number" name="card-number" required placeholder="XXXX XXXX XXXX XXXX" maxlength="16">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiry-date">Vencimiento</label>
+                        <input type="text" id="expiry-date" name="expiry-date" required placeholder="MM/AA" maxlength="5">
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" name="cvv" required placeholder="123" maxlength="4">
+                    </div>
+                </div>
+            </form>
+            
+            <h3 style="margin-top: 40px;">2. Otras Opciones de Pago</h3>
+            <div class="payment-options-row">
+                <button type="button" class="btn btn-secondary payment-option paypal-btn">
+                    Pagar con PayPal
+                </button>
+                <button type="button" class="btn btn-secondary payment-option transfer-btn">
+                    Transferencia Bancaria
+                </button>
+            </div>
+            
+        </div>
+            
+        <div class="checkout-summary-column">
+            <h3>3. Resumen del Pedido</h3>
+            <div id="checkout-items" class="summary-items-list">
+                <p class="empty-message">Tu carrito está vacío.</p>
+            </div>
+            
+            <div class="summary-total-details">
+                <p>Subtotal: <span id="subtotal-amount">$0.00</span></p>
+                <p>Envío: <span id="shipping-cost">$10.00</span></p>
+                <hr>
+                <p class="final-total">Total a Pagar: <span id="final-total-amount">$0.00</span></p>
+            </div>
+
+            <button type="submit" form="payment-form" class="btn btn-primary btn-pay-final">CONFIRMAR Y PAGAR</button>
+            
+        </div>
+    </div>
+</section>
+        
+    <section id="categorias" class="categorias">
+        <h2>NUEVA COLECCIÓN: Categorías</h2>
+        <p>Encuentra la moda ideal para todos: Hombre, Mujer y Niño.</p>
+        <div class="grid">
+            <div class="card card-category">
+                <img src="imagen/hombre.png" alt="Categoría Hombre">
+                <h3>Hombre</h3>
+                <p>Estilo moderno y actual.</p>
+                <a href="#" class="btn btn-secondary">Ver Moda Hombre</a>
+            </div>
+            <div class="card card-category">
+                <img src="imagen/mujer .png" alt="Categoría Mujer">
+                <h3>Mujer</h3>
+                <p>Elegancia, frescura y tendencia.</p>
+                <a href="#" class="btn btn-secondary">Ver Moda Mujer</a>
+            </div>
+            <div class="card card-category">
+                <img src="imagen/niño.png" alt="Categoría Niño">
+                <h3>Niño</h3>
+                <p>Moda divertida y cómoda.</p>
+                <a href="#" class="btn btn-secondary">Ver Moda Niño</a>
+            </div>
+             <div class="card card-category">
+                <img src="imagen/asesorios.png.png" alt="Categoría Accesorios">
+                <h3>Accesorios</h3>
+                <p>Complementa tu look.</p>
+                <a href="#" class="btn btn-secondary">Ver Accesorios</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="novedades" class="novedades">
+        <h2>CATÁLOGO: Nuevos Productos</h2>
+        <p>Conocé las últimas incorporaciones de nuestra colección.</p>
+        <div class="grid">
+            <div class="card card-product">
+                <img src="imagen/vestido-gala-seda .png" alt="Vestido de Gala">
+                <h3>Vestido de Gala Seda</h3>
+                <p>Precio: C$ 3679.15 </p>
+                <a href="#" class="btn btn-add">Añadir al carrito</a>
+            </div>
+            <div class="card card-product">
+                <img src="imagen/traje_hombre.png" alt="Traje de Hombre Lino">
+                <h3>Traje Lino Italiano</h3>
+                <p>Precio: C$ 8,800.00</p>
+                <a href="#" class="btn btn-add">Añadir al carrito</a>
+            </div>
+            <div class="card card-product">
+                <img src="imagen/conjunto-niño.png" alt="Conjunto Niño Premium">
+                <h3>Conjunto Niño Premium</h3>
+                <p>Precio: C$ 3,200.00</p>
+                <a href="#" class="btn btn-add">Añadir al carrito</a>
+            </div>
+            <div class="card card-product">
+                <img src="imagen/falda-elegante.png" alt="Falda Plisada Elegante">
+                <h3>Falda Plisada Larga</h3>
+                <p>Precio: C$ 2,800.00</p>
+                <a href="#" class="btn btn-add">Añadir al carrito</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="ofertas" class="ofertas">
+        <h2>OFERTAS ESPECIALES</h2>
+        <p>¡Grandes descuentos en prendas para *Hombre, Mujer y Niño*! Aprovechá los mejores precios de la temporada.</p>
+        
+        <h3 class="category-offer-title">Ofertas para Mujer (Ropa y Atuendos)</h3>
+        <div class="grid offers-grid">
+            <div class="card card-offer">
+                <img src="imagen/Vestido Midi Floral.png" alt="Vestido Floral en Oferta">
+                <h3>Vestido Midi Floral <span class="discount">-30%</span></h3>
+                <p class="original-price">C$ 3,800.00</p>
+                <p class="offer-price">C$ 2,660.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+            <div class="card card-offer">
+                <img src="imagen/blusa de seda.png" alt="Blusa Seda en Oferta">
+                <h3>Blusa de Seda Estampada <span class="discount">-25%</span></h3>
+                <p class="original-price">C$ 2,500.00</p>
+                <p class="offer-price">C$ 1,875.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+            <div class="card card-offer">
+                <img src="imagen/asesorios de mujer .png" alt="Accesorios de mujer en Oferta">
+                <h3>Accesorios <span class="discount">-20%</span></h3>
+                <p class="original-price">C$ 1,900.00</p>
+                <p class="offer-price">C$ 1,520.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+        </div>
+
+        <h3 class="category-offer-title">Ofertas para Hombre (Ropa y Atuendos)</h3>
+        <div class="grid offers-grid">
+            <div class="card card-offer">
+                <img src="imagen/camisa-casual-hombre.png" alt="Camisa Hombre en Oferta">
+                <h3>Camisa Casual de Rayas <span class="discount">-20%</span></h3>
+                <p class="original-price">C$ 1,900.00</p>
+                <p class="offer-price">C$ 1,520.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+            <div class="card card-offer">
+                <img src="imagen/pantalon-verde-hombres.png" alt="Pantalón Chino en Oferta">
+                <h3>Pantalón Chino Verde Claro <span class="discount">-15%</span></h3>
+                <p class="original-price">C$ 2,400.00</p>
+                <p class="offer-price">C$ 2,040.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+            <div class="card card-offer">
+                <img src="imagen/accesorio de hombre.png" alt="Accesorios de hombre">
+                <h3>Accesorios <span class="discount">-35%</span></h3>
+                <p class="original-price">C$ 1,100.00</p>
+                <p class="offer-price">C$ 715.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+        </div>
+
+        <h3 class="category-offer-title">Ofertas para Niño (Ropa y Atuendos)</h3>
+        <div class="grid offers-grid">
+            <div class="card card-offer">
+                <img src="imagen/camisa casual de niño.png" alt="Camisa casual de niño en Oferta">
+                <h3>Camisa casual <span class="discount">-30%</span></h3>
+                <p class="original-price">C$ 3,800.00</p>
+                <p class="offer-price">C$ 2,660.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+            <div class="card card-offer">
+                <img src="imagen/short casual de niño .png" alt="short casual de niño Oferta">
+                <h3>Short casual <span class="discount">-25%</span></h3>
+                <p class="original-price">C$ 2,500.00</p>
+                <p class="offer-price">C$ 1,875.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+            <div class="card card-offer">
+                <img src="imagen/accesorio de niño .png" alt="Accesorios de niño en Oferta">
+                <h3>Accesorios <span class="discount">-20%</span></h3>
+                <p class="original-price">C$ 1,900.00</p>
+                <p class="offer-price">C$ 1,520.00</p>
+                <a href="#" class="btn btn-add">Comprar Oferta</a>
+            </div>
+        </div>
+        
+        <a href="#all-offers" class="btn btn-primary" style="margin-top: 40px;">Ver Catálogo Completo de Ofertas</a>
+    </section>
+
+    <section id="blog" class="blog">
+        <h2>BLOG: Tendencias y Estilo</h2>
+        <p>Descubre nuestros consejos de moda, las últimas tendencias y cómo crear el atuendo perfecto.</p>
+        <div class="grid">
+            <div class="card card-blog">
+                <img src="imagen/vestido_de_gala_rojo_con_corset_mujer.png" alt="Vestido de Gala Rojo">
+                <h3>Vestido de Gala Rojo con Corset – Elegancia y Glamour</h3>
+                <p class="blog-meta">Publicado por Prisma | 29 AGO</p>
+                <p>Ideas y consejos para lucir radiante en tu próximo evento especial con un look vanguardista.</p>
+                <a href="#" class="btn btn-secondary">Continuar Leyendo</a>
+            </div>
+            <div class="card card-blog">
+                <img src="imagen/traje elegante de hombre .png" alt="Traje elegante de hombre">
+                <h3>traje elegante: Frescura y Elegancia en una sola prenda</h3>
+                <p class="blog-meta">Publicado por Prisma | 30 OCT</p>
+                <p>La prenda perfecta para la primavera y el verano. Descubre cómo combinarlo con accesorios.</p>
+                <a href="#" class="btn btn-secondary">Continuar Leyendo</a>
+            </div>
+            <div class="card card-blog">
+                 <img src="imagen/traje elegante de niño.png" alt="Traje elegante de niño">
+                <h3>Traje elegante: El toque final que transforma tu estilo</h3>
+                <p class="blog-meta">Publicado por Prisma | 29 AGO</p>
+                <p>Los accesorios son mucho más que un simple complemento; tienen el poder de elevar cualquier outfit.</p>
+                <a href="#" class="btn btn-secondary">Continuar Leyendo</a>
+            </div>
+        </div>
+        <a href="#" class="btn btn-primary" style="margin-top: 40px;">Ver Archivo Completo</a>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <p> Estamos en Managua, Nicaragua. Escríbenos o visítanos.</p>
+        <div class="contact-info">
+            <ul>
+                <li>📍 Dirección: Frente a la estación 5 de la policía, parada del centro comercial Managua, Nicaragua</li>
+                <li>📞 Teléfono: +505 8888 9999</li>
+                <li>📧 Correo: contacto@prisma.com.ni</li>
+            </ul>
+        </div>
+        <div class="social">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        </div>
+        
+        <div class="form-container">
+            <h3>Completa el formulario</h3>
+            <form>
+                <input type="text" placeholder="Nombre" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensaje" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© Primavera 2025 | Prisma Tienda de Ropa | Todos los derechos reservados.</p>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close-btn">X CERRAR</a>
+            <h3>INICIAR SESIÓN</h3>
+            <form>
+                <label for="username">Nombre de usuario o correo electrónico *</label>
+                <input type="text" id="username" required>
+                
+                <label for="password">Contraseña *</label>
+                <input type="password" name="password" required placeholder="Minimo 8 caracteres">
+
+                <button type="submit" class="btn btn-login">INGRESAR</button>
+                
+                <div class="options">
+                    <div>
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Recuérdame</label>
+                    </div>
+                    <a href="#">¿PERDIÓ LA CONTRASEÑA?</a>
+                </div>
+            </form>
+            <div class="register-link">
+                <p>¿Todavía no tiene cuenta?</p>
+                <a href="#" class="btn btn-register">CREAR UNA CUENTA</a>
+            </div>
+        </div>
+    </div>
+    
+    <div id="product-detail-modal" class="modal">
+        <div class="modal-contentproduct-detail-content">
+            <a href="#" class="close-btn" id="close-detail-btn"></a>
+        <div class="product-info-container">
+            <div class="product-detail-image-box">
+                <img id="detail-product-detail-info">
+                <h3 id="detail-product-name" src="" alt="Detalle del producto"></h3>
+        <div class="product-detail-info"> 
+            <h3 id="detail-product-name">Nombre de la prenda</h3>
+            <p class="detail-product-price" id="detail-product-price">$0.00</p>
+        <div class="product-options">
+            <label for="product.size">Seleciona Talla</label>
+            <select id="product-size">
+                <option value="S">S (chica)</option>
+                <option value="M" selected>M (Mediana)</option>
+                <option value="L">L (Grande)</option>
+                <option value="XL">XL (Extra Grande)</option>
+            </select>
+        </div>
+        <p id="detail-product-description">Descripcion detallada de la tela, el corte y los cuidados.</p>
+        <button id="add-to-cart-detail-btn" class="btn btn-primary btn-add">Añadir Al Carrito</button>
+            </div>
+            </div>
+        </div>
+        </div>
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('login-modal');
+            const loginLink = document.querySelector('a[href="#login-modal"]'); 
+            const closeBtn = document.querySelector('.modal-content .close-btn');
+
+            loginLink.onclick = function(e) {
+                e.preventDefault(); 
+                modal.style.display = "block";
+            }
+            closeBtn.onclick = function() {
+                modal.style.display = "none";
+            }
+            window.onclick = function(event) {
+                if (event.target == modal) {
+                    modal.style.display = "none";
+                }
+            }
+        });
+    </script>
+    <div id="login-modal" class="modal">
+        </div>
+    
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-content">
+            <a href="#" class="close-btn cart-close-btn">X CERRAR</a>
+            <h3>CARRITO DE COMPRAS</h3>
+            
+            <div id="cart-items-container" class="cart-items-container">
+                <p class="empty-cart-message">Tu carrito está vacío.</p>
+            </div>
+
+            <div class="cart-summary">
+                <div class="cart-total-line">
+                    <span>Subtotal:</span>
+                    <span id="cart-subtotal">C$ 0.00</span>
+                </div>
+                <div class="cart-total-line final-total">
+                    <span>Total a Pagar:</span>
+                    <span id="cart-final-total">C$ 0.00</span>
+                </div>
+            </div>
+            
+            <button id="checkout-button" class="btn btn-primary" disabled>IR A PAGAR</button>
+            <a href="#novedades" class="btn btn-secondary continue-shopping">Seguir Comprando</a>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-contentcart-content">
+            <a href="#" class="close-btn" id="close-cart-btn">X</a>
+            <h2>Tu Carrito de Compras</h2>
+            <div id="cart-items-container" class="cart-items-list">
+                <p class="empty-message">El Carrito esta vacio.</p>
+            </div>
+        <div class="cart-summary">
+            <p>Total: <span id="cart-total-amount">$0.00</span></p>
+        </div>
+        <a href="#checkout-page" id="go-to-checkout-page" class="btn btn-primary btn-checkout">Finalizar Compra</a>
+        </div>
+    </div>
+</body>
+</html>
